@@ -1,0 +1,8 @@
+<Solution>
+  <BuildType Name="Debug" />
+  <BuildType Name="Release" />
+  <Platform Name="x64" />
+  <Project Path="src/ESimManager.vcxproj" />
+  <Project Path="tests/ESimManagerTests.vcxproj" />
+</Solution>
+
